@@ -1,0 +1,20 @@
+﻿{
+  "command": ["docker", "build", "--progress=plain", "--no-cache", "-f", "data/real-candidate-241880515.Dockerfile", "-t", "e14-timeout-probe", "work/e14-timeout-01/draft-build/project"],
+  "timeout_s": 15.0,
+  "grace_s": 40.0,
+  "pid": 389498,
+  "pgid": 389498,
+  "started_at": 1796696209.658449,
+  "killed_at": 1796696224.6585844,
+  "reaped_at": 1796696224.662927,
+  "exit_code": -9,
+  "term_signal": 9,
+  "residue": [{"at": 1796696224.7485094, "build_clients": [], "containers": []}],
+  "daemon_side": "not provable from the client: SIGKILL does not cancel a build dockerd already started",
+  "outcome": "deadline-expired",
+  "kill_to_reap_ms": 4.3,
+  "total_ms": 15004.5,
+  "clean_after_s": 0.1,
+  "residue_clear": true,
+  "note": "no-cache build was actually running when the deadline hit (15s); client gone in 4.3ms and no build client remained 0.1s later"
+}

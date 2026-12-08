@@ -17,3 +17,8 @@ data/
 /work/
 *.pyc
 Dockerfile.before-mirror-change
+
+# 本地预览与临时文件（不进仓库）
+.dsh-office-*/
+汇报材料/
+~$*.docx
